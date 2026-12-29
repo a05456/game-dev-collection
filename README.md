@@ -5,6 +5,10 @@
 ![Game Development](https://img.shields.io/badge/Games-HTML5%20%7C%20Python%20%7C%20Unity-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Languages](https://img.shields.io/badge/Languages-Hebrew%20%7C%20English-orange)
+![GitHub stars](https://img.shields.io/github/stars/a05456/game-dev-collection?style=social)
+![GitHub forks](https://img.shields.io/github/forks/a05456/game-dev-collection?style=social)
+
+> **🌐 [View Live Demo](https://a05456.github.io/game-dev-collection/)** | **📖 [Read in Hebrew](INDEX.md)** | **🎮 [Unity Guide](UNITY_START_HERE.md)**
 
 ## 🎯 מה כלול בפרויקט?
 
